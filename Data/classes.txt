@@ -1,0 +1,70 @@
+1
+10
+2
+3
+4
+5
+6
+7
+8
+9
+L
+a
+afternoon
+b
+bad
+c
+come here
+d
+e
+evening
+excuse me
+f
+g
+good
+good afternoon
+good bye
+good morning
+h
+happy
+he
+hi
+how are you
+i
+i am
+i am fine
+i don't know
+j
+k
+m
+may be
+morning
+my
+n
+name
+nice to meet you
+no
+no problem
+o
+of course
+okay
+p
+please
+q
+r
+s
+sorry
+t
+take care
+thank you
+they
+u
+v
+w
+we
+welcome
+x
+y
+yes
+you
+z
