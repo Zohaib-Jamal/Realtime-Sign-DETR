@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# DVC - handled by DVC, but good to ensure
+/runs
+*.pt
+
+# System
+.DS_Store
+Thumbs.db
+
+# Project specific
+notes.json
+/data_split

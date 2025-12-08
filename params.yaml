@@ -1,0 +1,23 @@
+remote:
+  owner: "l232509"
+  name: "Sign-DETR"
+  mlflow: true
+
+data:
+  input:
+    classes_path: "classes.txt"
+    images_root: "images"
+  output:
+    root: "data_split"
+  split:
+    val_size: 0.1
+    test_size: 0.1
+    seed: 42
+
+train:
+  model_name: "rtdetr-l.pt"
+  epochs: 150
+  imgsz_divisor: 32
+  batch_size: 8
+  deterministic: true
+  workers: 0

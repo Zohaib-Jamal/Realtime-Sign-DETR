@@ -1,0 +1,107 @@
+1
+10
+2
+3
+4
+5
+6
+7
+8
+9
+EOT
+L
+a
+afternoon
+b
+bad
+bag
+big
+c
+car
+chair
+come here
+computer
+d
+drink
+e
+eat
+evening
+excuse me
+f
+food
+friend
+g
+good
+good afternoon
+good bye
+good morning
+h
+happy
+he
+hello
+hi
+home
+how are you
+i
+i am
+i am fine
+i don't know
+j
+k
+listen
+look
+m
+market
+may be
+morning
+my
+n
+name
+nice to meet you
+night
+no
+no problem
+now
+o
+of course
+okay
+p
+phone
+please
+q
+r
+read
+run
+s
+sad
+she
+sit
+sleep
+small
+sorry
+speak
+stand
+stop
+t
+table
+take care
+teacher
+thank you
+they
+today
+tomorrow
+u
+v
+w
+wait
+walk
+water
+we
+welcome
+write
+x
+y
+yes
+yesterday
+you
+z

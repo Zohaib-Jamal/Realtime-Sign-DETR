@@ -1,0 +1,9 @@
+ultralytics
+mlflow
+dagshub
+dvc
+scikit-learn
+pandas
+pyyaml
+pillow
+openpyxl

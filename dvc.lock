@@ -1,0 +1,28 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python prepare.py
+    deps:
+    - path: classes.txt
+      hash: md5
+      md5: 260201ba7381863f09942dd1337008b9
+      size: 545
+    - path: images
+      hash: md5
+      md5: ec7dbb8773101ccb74e6f05071d0f775.dir
+      size: 119267001
+      nfiles: 1451
+    - path: params.yaml
+      hash: md5
+      md5: 1429b0c1a61d4784b5f9a1d718f43eb3
+      size: 372
+    - path: prepare.py
+      hash: md5
+      md5: 3fa04cfa486af86cff4a241419c0533d
+      size: 5300
+    outs:
+    - path: data_split
+      hash: md5
+      md5: c1d24385e673f6aa59b8b13d73ab3bdb.dir
+      size: 119381137
+      nfiles: 2904

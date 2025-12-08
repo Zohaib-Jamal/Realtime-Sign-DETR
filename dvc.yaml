@@ -1,0 +1,19 @@
+stages:
+  prepare:
+    cmd: python prepare.py
+    deps:
+      - prepare.py
+      - params.yaml
+      - classes.txt
+      - images
+    outs:
+      - data_split
+
+  train:
+    cmd: python train.py
+    deps:
+      - train.py
+      - params.yaml
+      - data_split
+    outs:
+      - runs/train/rtdetr_sign_language
