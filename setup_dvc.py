@@ -74,10 +74,46 @@ def main():
     run_command(f"dvc remote modify --local {remote_name} secret_access_key {secret_key}")
     run_command(f"dvc remote modify --local {remote_name} region {region}")
 
-    print("\n=== Success! ===")
+    print(f"\n=== Success! ===")
     print(f"DVC remote '{remote_name}' configured to {s3_url}.")
-    print("You can now run 'dvc push' to upload data to S3.")
-    print("Run 'dvc repro' to execute the pipeline.")
+    
+    # 4. Git Configuration (Optional)
+    print("\n=== GitHub Configuration ===")
+    setup_git = input("Do you want to configure GitHub credentials now? (y/n): ").strip().lower()
+    if setup_git == 'y':
+        gh_user = input("Enter GitHub Username: ").strip()
+        gh_token = input("Enter GitHub Personal Access Token: ").strip()
+        repo_url = input("Enter Repository URL (https://github.com/...): ").strip()
+        
+        if gh_user and gh_token and repo_url:
+            # Construct authed URL
+            if "https://" in repo_url:
+                clean_url = repo_url.replace("https://", "")
+                auth_url = f"https://{gh_user}:{gh_token}@{clean_url}"
+            else:
+                auth_url = f"https://{gh_user}:{gh_token}@{repo_url}"
+            
+            print("Configuring git remote 'origin'...")
+            # Remove existing origin if present
+            try: 
+                subprocess.run("git remote remove origin", shell=True, check=False, stderr=subprocess.DEVNULL)
+            except: pass
+            
+            run_command(f"git remote add origin {auth_url}")
+            print(f"Git remote 'origin' added with credentials.")
+            
+            # Ask to push
+            do_push = input("Push code to GitHub now? (y/n): ").strip().lower()
+            if do_push == 'y':
+                branch = input("Enter branch name [feature/dvc-pipeline]: ").strip() or "feature/dvc-pipeline"
+                run_command(f"git checkout -b {branch} || git checkout {branch}")
+                run_command("git add .")
+                run_command('git commit -m "Setup DVC pipeline with S3 integration" || echo "Nothing to commit"')
+                run_command(f"git push -u origin {branch}")
+        else:
+            print("Skipping GitHub setup due to missing inputs.")
+
+    print("\nSetup Complete. Run 'dvc push' to upload data to S3 if not already done.")
 
 if __name__ == "__main__":
     main()
