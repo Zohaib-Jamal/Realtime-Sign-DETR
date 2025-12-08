@@ -1,0 +1,9 @@
+dvc
+dvc-s3
+ultralytics
+dagshub
+mlflow
+scikit-learn
+Pillow
+pyyaml
+boto3

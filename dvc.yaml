@@ -1,0 +1,11 @@
+stages:
+  train:
+    cmd: python train.py
+    deps:
+      - data/images
+      - data/labels
+      - data/classes.txt
+      - train.py
+    outs:
+      - runs/train/rtdetr_sign_language
+      - data_split

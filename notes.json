@@ -1,0 +1,437 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "1"
+    },
+    {
+      "id": 1,
+      "name": "10"
+    },
+    {
+      "id": 2,
+      "name": "2"
+    },
+    {
+      "id": 3,
+      "name": "3"
+    },
+    {
+      "id": 4,
+      "name": "4"
+    },
+    {
+      "id": 5,
+      "name": "5"
+    },
+    {
+      "id": 6,
+      "name": "6"
+    },
+    {
+      "id": 7,
+      "name": "7"
+    },
+    {
+      "id": 8,
+      "name": "8"
+    },
+    {
+      "id": 9,
+      "name": "9"
+    },
+    {
+      "id": 10,
+      "name": "EOT"
+    },
+    {
+      "id": 11,
+      "name": "L"
+    },
+    {
+      "id": 12,
+      "name": "a"
+    },
+    {
+      "id": 13,
+      "name": "afternoon"
+    },
+    {
+      "id": 14,
+      "name": "b"
+    },
+    {
+      "id": 15,
+      "name": "bad"
+    },
+    {
+      "id": 16,
+      "name": "bag"
+    },
+    {
+      "id": 17,
+      "name": "big"
+    },
+    {
+      "id": 18,
+      "name": "c"
+    },
+    {
+      "id": 19,
+      "name": "car"
+    },
+    {
+      "id": 20,
+      "name": "chair"
+    },
+    {
+      "id": 21,
+      "name": "come here"
+    },
+    {
+      "id": 22,
+      "name": "computer"
+    },
+    {
+      "id": 23,
+      "name": "d"
+    },
+    {
+      "id": 24,
+      "name": "drink"
+    },
+    {
+      "id": 25,
+      "name": "e"
+    },
+    {
+      "id": 26,
+      "name": "eat"
+    },
+    {
+      "id": 27,
+      "name": "evening"
+    },
+    {
+      "id": 28,
+      "name": "excuse me"
+    },
+    {
+      "id": 29,
+      "name": "f"
+    },
+    {
+      "id": 30,
+      "name": "food"
+    },
+    {
+      "id": 31,
+      "name": "friend"
+    },
+    {
+      "id": 32,
+      "name": "g"
+    },
+    {
+      "id": 33,
+      "name": "good"
+    },
+    {
+      "id": 34,
+      "name": "good afternoon"
+    },
+    {
+      "id": 35,
+      "name": "good bye"
+    },
+    {
+      "id": 36,
+      "name": "good morning"
+    },
+    {
+      "id": 37,
+      "name": "h"
+    },
+    {
+      "id": 38,
+      "name": "happy"
+    },
+    {
+      "id": 39,
+      "name": "he"
+    },
+    {
+      "id": 40,
+      "name": "hello"
+    },
+    {
+      "id": 41,
+      "name": "hi"
+    },
+    {
+      "id": 42,
+      "name": "home"
+    },
+    {
+      "id": 43,
+      "name": "how are you"
+    },
+    {
+      "id": 44,
+      "name": "i"
+    },
+    {
+      "id": 45,
+      "name": "i am"
+    },
+    {
+      "id": 46,
+      "name": "i am fine"
+    },
+    {
+      "id": 47,
+      "name": "i don't know"
+    },
+    {
+      "id": 48,
+      "name": "j"
+    },
+    {
+      "id": 49,
+      "name": "k"
+    },
+    {
+      "id": 50,
+      "name": "listen"
+    },
+    {
+      "id": 51,
+      "name": "look"
+    },
+    {
+      "id": 52,
+      "name": "m"
+    },
+    {
+      "id": 53,
+      "name": "market"
+    },
+    {
+      "id": 54,
+      "name": "may be"
+    },
+    {
+      "id": 55,
+      "name": "morning"
+    },
+    {
+      "id": 56,
+      "name": "my"
+    },
+    {
+      "id": 57,
+      "name": "n"
+    },
+    {
+      "id": 58,
+      "name": "name"
+    },
+    {
+      "id": 59,
+      "name": "nice to meet you"
+    },
+    {
+      "id": 60,
+      "name": "night"
+    },
+    {
+      "id": 61,
+      "name": "no"
+    },
+    {
+      "id": 62,
+      "name": "no problem"
+    },
+    {
+      "id": 63,
+      "name": "now"
+    },
+    {
+      "id": 64,
+      "name": "o"
+    },
+    {
+      "id": 65,
+      "name": "of course"
+    },
+    {
+      "id": 66,
+      "name": "okay"
+    },
+    {
+      "id": 67,
+      "name": "p"
+    },
+    {
+      "id": 68,
+      "name": "phone"
+    },
+    {
+      "id": 69,
+      "name": "please"
+    },
+    {
+      "id": 70,
+      "name": "q"
+    },
+    {
+      "id": 71,
+      "name": "r"
+    },
+    {
+      "id": 72,
+      "name": "read"
+    },
+    {
+      "id": 73,
+      "name": "run"
+    },
+    {
+      "id": 74,
+      "name": "s"
+    },
+    {
+      "id": 75,
+      "name": "sad"
+    },
+    {
+      "id": 76,
+      "name": "she"
+    },
+    {
+      "id": 77,
+      "name": "sit"
+    },
+    {
+      "id": 78,
+      "name": "sleep"
+    },
+    {
+      "id": 79,
+      "name": "small"
+    },
+    {
+      "id": 80,
+      "name": "sorry"
+    },
+    {
+      "id": 81,
+      "name": "speak"
+    },
+    {
+      "id": 82,
+      "name": "stand"
+    },
+    {
+      "id": 83,
+      "name": "stop"
+    },
+    {
+      "id": 84,
+      "name": "t"
+    },
+    {
+      "id": 85,
+      "name": "table"
+    },
+    {
+      "id": 86,
+      "name": "take care"
+    },
+    {
+      "id": 87,
+      "name": "teacher"
+    },
+    {
+      "id": 88,
+      "name": "thank you"
+    },
+    {
+      "id": 89,
+      "name": "they"
+    },
+    {
+      "id": 90,
+      "name": "today"
+    },
+    {
+      "id": 91,
+      "name": "tomorrow"
+    },
+    {
+      "id": 92,
+      "name": "u"
+    },
+    {
+      "id": 93,
+      "name": "v"
+    },
+    {
+      "id": 94,
+      "name": "w"
+    },
+    {
+      "id": 95,
+      "name": "wait"
+    },
+    {
+      "id": 96,
+      "name": "walk"
+    },
+    {
+      "id": 97,
+      "name": "water"
+    },
+    {
+      "id": 98,
+      "name": "we"
+    },
+    {
+      "id": 99,
+      "name": "welcome"
+    },
+    {
+      "id": 100,
+      "name": "write"
+    },
+    {
+      "id": 101,
+      "name": "x"
+    },
+    {
+      "id": 102,
+      "name": "y"
+    },
+    {
+      "id": 103,
+      "name": "yes"
+    },
+    {
+      "id": 104,
+      "name": "yesterday"
+    },
+    {
+      "id": 105,
+      "name": "you"
+    },
+    {
+      "id": 106,
+      "name": "z"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
