@@ -2,6 +2,7 @@ ultralytics
 mlflow
 dagshub
 dvc
+dvc-gdrive
 scikit-learn
 pandas
 pyyaml
